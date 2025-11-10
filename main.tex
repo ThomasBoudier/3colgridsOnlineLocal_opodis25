@@ -92,27 +92,6 @@
 \end{figure}
 \end{frame}
 
-\begin{frame}{Online-LOCAL in a nutshell}
-\begin{block}{Rules of the Determinitsitc Online-LOCAL~\cite{akbari2021locality}\footnote{Akbari and al. Locality in online, dynamic, sequential, and distributed graph
-algorithms, 2022} game}
-    Algorithm tries to solve a problem on a graph class $\mathcal{G}$ with locality $T$.
-    \begin{block}{Algorithm}
-        \begin{itemize}
-            \item Solve the problem sequentially, node by node. 
-            \item Each time a node is revealed, \emph{must} commit to a label and never change it.
-            \item makes decision based on all the nodes previously revealed and all their $T$-neighborhood.
-        \end{itemize}    
-    \end{block}
-    \begin{block}{Adversary}
-        \begin{itemize}
-            \item Choose which node to reveal to the Algorithm.
-            \item When a node is revealed, reveal also its $T$-neighborhood.
-            \item Can \emph{change, without the Algorithm knowing} how the graph exactly looks like outside of the revealed areas, as long as it stays in $\mathcal{G}$ 
-        \end{itemize}
-    \end{block}    
-\end{block}
-\end{frame}
-
 
 \begin{frame}{Online-LOCAL in a nutshell}
 \begin{block}{Rules of the Determinitsitc Online-LOCAL~\cite{akbari2021locality}\footnote{Akbari and al. Locality in online, dynamic, sequential, and distributed graph

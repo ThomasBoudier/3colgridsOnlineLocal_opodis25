@@ -478,7 +478,6 @@ INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\latex-fon
 INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi9.tfm
 INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi8.tfm
 INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssi8.tfm
-INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssi10.tfm
 INPUT .\figures\1.1.png
 INPUT .\figures\1.1.png
 INPUT .\figures\1.1.png
@@ -508,6 +507,7 @@ INPUT .\figures\1.4.png
 INPUT .\figures\1.4.png
 INPUT .\figures\1.4.png
 INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssi12.tfm
+INPUT C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssi10.tfm
 INPUT .\main.toc
 INPUT .\main.toc
 INPUT main.toc
