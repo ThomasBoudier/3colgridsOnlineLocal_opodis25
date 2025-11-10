@@ -1,0 +1,51 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 6 items.
+The style file: plain.bst
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+Database file #1: bibliography.bib
+Warning--empty booktitle in akbari2025online
+Warning--empty booktitle in chang2024tight
+You've used 3 entries,
+            2118 wiz_defined-function locations,
+            510 strings with 4727 characters,
+and the built_in function-call counts, 1283 in all, are:
+= -- 99
+> -- 119
+< -- 0
++ -- 48
+- -- 44
+* -- 104
+:= -- 238
+add.period$ -- 9
+call.type$ -- 3
+change.case$ -- 30
+chr.to.int$ -- 0
+cite$ -- 5
+duplicate$ -- 36
+empty$ -- 70
+format.name$ -- 44
+if$ -- 241
+int.to.chr$ -- 0
+int.to.str$ -- 3
+missing$ -- 3
+newline$ -- 18
+num.names$ -- 6
+pop$ -- 40
+preamble$ -- 1
+purify$ -- 27
+quote$ -- 0
+skip$ -- 22
+stack$ -- 0
+substring$ -- 16
+swap$ -- 3
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 12
+warning$ -- 2
+while$ -- 6
+width$ -- 4
+write$ -- 30
+(There were 2 warnings)

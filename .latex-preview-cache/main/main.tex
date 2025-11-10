@@ -1,0 +1,286 @@
+\documentclass{beamer}
+%\documentclass[handout]{beamer}
+
+\usepackage{beamerbasenavigation}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{latexsym}
+\usepackage{tabularx}
+%\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{ifthen}
+\usepackage{subcaption}
+\usepackage{multirow}
+\usepackage[dvipsnames]{xcolor}
+
+\title[Orientation does not help]{Orientation does not help with 3-coloring a grid in online-LOCAL
+}
+%\subtitle{subtitle}
+
+\author[T. Boudier]{
+  Thomas Boudier
+}
+
+\institute[]{%
+  Gran Sasso Science Institute (GSSI), L'Aquila, Italy\\
+  \texttt{thomas.boudier@gssi.it}
+}
+
+\date{Dec. 25}
+
+%%%%%%%%%%%%%%%  OPTIONS
+\input{gssi}
+
+\makeatother
+\setbeamertemplate{footline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.2\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+    \usebeamerfont{author in head/foot}\insertshortauthor
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.6\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}%
+    \usebeamerfont{title in head/foot}\insertshorttitle\hspace*{3em}
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.2\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+    \insertframenumber{} / \inserttotalframenumber\hspace*{1ex}
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+
+\makeatletter
+\begin{document}
+
+\AtBeginSubsection[]
+{
+   \begin{frame}
+       \frametitle{Outline}
+       \tableofcontents[currentsection,currentsubsection]
+   \end{frame}
+}
+\AtBeginSection[]
+{
+   \begin{frame}
+       \frametitle{Outline}
+       \tableofcontents[currentsection,currentsubsection]
+   \end{frame}
+}
+
+\frame{\titlepage}
+
+\section{Preliminaries}
+
+\begin{frame}{Coloring on grids}
+\begin{block}{3-coloring}
+    Nodes get assigned a number in $\{1,2,3\}$ s.t. adjacent nodes get a different number.
+\end{block}
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.45\linewidth]{figures/0.png}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.45\linewidth]{figures/0.1.png}
+\end{subfigure}
+%\caption{Two representations of a 3-coloring of a 2 grid.}
+%\label{fig:test}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Online-LOCAL in a nutshell}
+\begin{block}{Rules of the Determinitsitc Online-LOCAL game  (2022)}~\cite{akbari2021locality}
+    Algorithm tries to solve a problem on a graph class $\mathcal{G}$ with locality $T$.
+    \begin{block}{Algorithm}
+        \begin{itemize}
+            \item Solve the problem sequentially, node by node. 
+            \item Each time a node is revealed, \emph{must} commit to a label and never change it.
+            \item makes decision based on all the nodes previously revealed and all their $T$-neighborhood.
+        \end{itemize}    
+    \end{block}
+    \begin{block}{Adversary}
+        \begin{itemize}
+            \item Choose which node to reveal to the Algorithm.
+            \item When a node is revealed, reveal also its $T$-neighborhood.
+            \item Can \emph{change, without the Algorithm knowing} how the graph exactly looks like outside of the revealed areas, as long as it stays in $\mathcal{G}$ 
+        \end{itemize}
+    \end{block}    
+\end{block}
+\end{frame}
+
+\begin{frame}{Example}
+\begin{center}
+  \begin{tikzpicture}
+    \node<1> (img1) {\includegraphics[width=0.95\linewidth]{figures/1.1.png}};
+    \node<2> (img2) {\includegraphics[width=0.95\linewidth]{figures/1.2.png}};
+    \node<3> (img3) {\includegraphics[width=0.95\linewidth]{figures/1.3.png}};
+    \node<4> (img4) {\includegraphics[width=0.95\linewidth]{figures/1.4.png}};
+  \end{tikzpicture}
+\end{center}
+
+    
+\end{frame}
+
+\begin{frame}{Coloring grids in Online-LOCAL}
+
+\begin{block}{State of the Art on $3$-coloring \emph{unoriented} grids}
+\begin{itemize}
+    \item $\Omega(\log n)$ Chang et. al.~\cite{chang2024tight} (2024) for \emph{deterministic} Online LOCAL
+    \item $\Omega(\log n)$ Akbari et. al.~\cite{akbari2025online} (2025) for \emph{randomized} Online-LOCAL
+\end{itemize}    
+\end{block}
+
+We prove a $\Omega(\log n)$ lower bound for both models
+\end{frame}
+
+\section{Getting a LB for unoriented grid}
+\begin{frame}{A story of potential (1/2)}
+\begin{center}
+  \begin{tikzpicture}
+    \node<1> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.1.png}};
+    %\node<2> (img2) {\includegraphics[width=0.95\linewidth]{figures/2.2.png}};
+    \node<3> (img3) {\includegraphics[width=0.95\linewidth]{figures/2.3.png}};
+    \node<4> (img4) {\includegraphics[width=0.95\linewidth]{figures/2.4.png}};
+    \node<5> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.5.png}};
+    %\node<6> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.6.png}};
+    \node<7> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.7.png}};
+    \node<8> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.8.png}};
+    \node<9> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.9.png}};
+    \node<10> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.10.png}};
+    \node<11> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.11.png}};
+    \node<12> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.12.png}};
+    \node<13> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.13.png}};
+    \node<14> (img1) {\includegraphics[width=0.95\linewidth]{figures/2.14.png}};
+    
+      \end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{A story of potential (2/2)}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.9\linewidth]{figures/3.2.png}
+        \caption{An increase of potential interpreted as difference of height}
+    \end{figure}
+    
+    \begin{block}{Potential function $p$}
+        Given a $3$-coloring:
+        \begin{itemize}
+          \item $p($\fcolorbox{black}{yellow}{\rule{0pt}{6pt}\rule{6pt}{0pt}},\fcolorbox{black}{black}{\rule{0pt}{6pt}\rule{6pt}{0pt}},\fcolorbox{black}{green}{\rule{0pt}{6pt}\rule{6pt}{0pt}}$) = +1$
+          \item $p($\fcolorbox{black}{green}{\rule{0pt}{6pt}\rule{6pt}{0pt}},\fcolorbox{black}{black}{\rule{0pt}{6pt}\rule{6pt}{0pt}},\fcolorbox{black}{yellow}{\rule{0pt}{6pt}\rule{6pt}{0pt}}$) = -1$
+          \item $p($anything else$) = 0$
+
+          % \fcolorbox{black}{green}{\rule{0pt}{6pt}\rule{6pt}{0pt}}
+          % \fcolorbox{black}{yellow}{\rule{0pt}{6pt}\rule{6pt}{0pt}}
+          % \fcolorbox{black}{black}{\rule{0pt}{6pt}\rule{6pt}{0pt}}
+
+        \end{itemize}
+    \end{block}
+
+\end{frame}
+
+\begin{frame}{Potential properties}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\linewidth]{figures/potential_cycles.png}
+        \caption{Depiction of the evolution of the potential of a closed walk}
+    \end{figure}
+
+    \begin{block}{Potential of a cycle ~\cite{chang2024tight}}
+        For a valid $3$-coloring, the potential of any cycle is $0$.
+    \end{block}
+
+    Important: this property holds for \emph{all} cycles aka it works over \emph{long distances.}
+    
+\end{frame}
+
+\begin{frame}{Is it realistic to expect big potential variations?}
+
+\begin{block}{Logarithmic boosting ~\cite{chang2024tight}(\emph{does} work on oriented grids)}
+    There exist an adversarial strategy that create a path of potential increase of $\Omega (k)$ on a path of size $O(2^k)$.
+\end{block}
+
+Hence we can build a path of length $<\sqrt{n}$ and potential increase $\log n$
+
+
+\end{frame}
+
+\begin{frame}{Deterministic lowerboud (citation)}
+  \begin{center}
+    
+ 
+  \begin{tikzpicture}
+      \node<1> (img1) {\includegraphics[width=0.95\linewidth]{figures/5.0.png}};
+    \node<2> (img2) {\includegraphics[width=0.95\linewidth]{figures/5.1.png}};
+    \node<3> (img3) {\includegraphics[width=0.95\linewidth]{figures/5.2.png}};
+    \end{tikzpicture}
+  \end{center} 
+\end{frame}
+
+\section{Getting a LB on oriented grids}
+\begin{frame}{Quasilinear boosting (1/2)}
+  
+\begin{block}{Quasilinear boosting on rows \emph{(new result)}}
+    With $T=o(\log n)$ there exist an adversarial strategy on oriented grids and s.t. there exists constants $c_x \ge 1/2^{O(T)}$ s.t. for all paths of length $k$, the potential increase is at least $c_x \cdot k$.
+\end{block}
+\begin{center}
+  \begin{tikzpicture}
+    \node<1> (img1) {\includegraphics[width=0.8\linewidth]{figures/6.1.png}};
+    \node<2> (img2) {\includegraphics[width=0.8\linewidth]{figures/6.2.png}};
+  \end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Quasilinear boosting (2/2)}
+maybe a detailed explanation if enough time
+\begin{block}{Quasilinear boosting on slopes \emph{(new result)}}
+    Given any angle $\theta \in (0,2\pi]$ there exist an adversarial strategy on oriented grids s.t. for any target potential $k = o(\log n)$ that creates a path $P$ such that:
+    \begin{itemize}
+        \item $P$ is "close enough" from a slope of angle $\theta$
+        \item The potential increase along $P$ is at least $k$
+    \end{itemize}
+      \end{block}
+\end{frame}
+
+\begin{frame}{Contradiction}
+  \begin{center}
+    \begin{tikzpicture}
+      \node<1> (img1) {\includegraphics[width=0.95\linewidth]{figures/7.1.png}};
+    \node<2> (img2) {\includegraphics[width=0.95\linewidth]{figures/7.2.png}};
+    \node<3> (img3) {\includegraphics[width=0.95\linewidth]{figures/7.3.png}};
+    \node<4> (img4) {\includegraphics[width=0.95\linewidth]{figures/7.4.png}};
+    \end{tikzpicture}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item 
+    \item Big idea for the LB: observe a property that is true "over long distances" and devise a strategy to break it
+    \item Original proof ~\cite{chang2024tight} uses directional ambiguity at the very end
+    \item New proof for LB in Online LOCAL that does \emph{not} relies on directional ambiguity
+  \end{itemize}
+To be found in the full paper: same $\Omega(\log n)$lower bound for randomized Online-LOCAL!
+\end{frame}
+
+\begin{frame}
+  \frametitle{Thank you for your attention!}
+  \begin{center}
+    \Huge Questions?
+  \end{center}
+\end{frame}
+
+\begin{frame}{Bibliography}
+    
+
+\bibliographystyle{plain}
+\bibliography{bibliography.bib}
+
+\end{frame}
+
+\end{document}
+

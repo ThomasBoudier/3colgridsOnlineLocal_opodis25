@@ -1,0 +1,23 @@
+\begin{thebibliography}{1}
+
+\bibitem{akbari2025online}
+Amirreza Akbari, Xavier Coiteux-Roy, Francesco d'Amore, Fran{\c{c}}ois Le~Gall,
+  Henrik Lievonen, Darya Melnyk, Augusto Modanese, Shreyas Pai, Marc-Olivier
+  Renou, V{\'a}clav Rozho{\v{n}}, et~al.
+\newblock Online locality meets distributed quantum computing.
+\newblock 2025.
+
+\bibitem{akbari2021locality}
+Amirreza Akbari, Navid Eslami, Henrik Lievonen, Darya Melnyk, Joona
+  S{\"a}rkij{\"a}rvi, and Jukka Suomela.
+\newblock Locality in online, dynamic, sequential, and distributed graph
+  algorithms.
+\newblock {\em arXiv preprint arXiv:2109.06593}, 2021.
+
+\bibitem{chang2024tight}
+Yi-Jun Chang, Gopinath Mishra, Hung~Thuan Nguyen, Mingyang Yang, and Yu-Cheng
+  Yeh.
+\newblock A tight lower bound for 3-coloring grids in the online-local model.
+\newblock 2024.
+
+\end{thebibliography}
