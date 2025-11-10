@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.27)  10 NOV 2025 13:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.27)  10 NOV 2025 13:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -811,31 +811,31 @@ Package pdftex.def Info: logo-infn.png  used on input line 72.
 [2
 
 ]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 93.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 92.
  (C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 93.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 92.
  (C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+lasy on input line 93.
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 92.
  (C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
-LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 93.
+LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 92.
  (C:\Users\Omistaja\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/mathkerncmss.
 )
 <figures/0.png, id=109, 582.175pt x 572.1375pt>
 File: figures/0.png Graphic file (type png)
 <use figures/0.png>
-Package pdftex.def Info: figures/0.png  used on input line 93.
+Package pdftex.def Info: figures/0.png  used on input line 92.
 (pdftex.def)             Requested size: 77.01591pt x 75.68126pt.
 <figures/0.1.png, id=111, 579.16376pt x 569.12625pt>
 File: figures/0.1.png Graphic file (type png)
 <use figures/0.1.png>
-Package pdftex.def Info: figures/0.1.png  used on input line 93.
+Package pdftex.def Info: figures/0.1.png  used on input line 92.
 (pdftex.def)             Requested size: 77.01591pt x 75.67374pt.
 
 
@@ -849,10 +849,10 @@ Package pdftex.def Info: figures/0.1.png  used on input line 93.
 <figures/1.1.png, id=187, 702.625pt x 480.79625pt>
 File: figures/1.1.png Graphic file (type png)
 <use figures/1.1.png>
-Package pdftex.def Info: figures/1.1.png  used on input line 120.
+Package pdftex.def Info: figures/1.1.png  used on input line 119.
 (pdftex.def)             Requested size: 325.17949pt x 222.51883pt.
 
-Overfull \vbox (1.21156pt too high) detected at line 120
+Overfull \vbox (1.21156pt too high) detected at line 119
  []
 
 
@@ -860,13 +860,13 @@ Overfull \vbox (1.21156pt too high) detected at line 120
 [5
 
  <./figures/1.1.png>]
-<figures/1.2.png, id=215, 1278.7775pt x 875.27pt>
+<figures/1.2.png, id=216, 1278.7775pt x 875.27pt>
 File: figures/1.2.png Graphic file (type png)
 <use figures/1.2.png>
-Package pdftex.def Info: figures/1.2.png  used on input line 120.
+Package pdftex.def Info: figures/1.2.png  used on input line 119.
 (pdftex.def)             Requested size: 325.17949pt x 222.56987pt.
 
-Overfull \vbox (1.26259pt too high) detected at line 120
+Overfull \vbox (1.26259pt too high) detected at line 119
  []
 
 
@@ -877,10 +877,10 @@ Overfull \vbox (1.26259pt too high) detected at line 120
 <figures/1.3.png, id=244, 1278.7775pt x 875.27pt>
 File: figures/1.3.png Graphic file (type png)
 <use figures/1.3.png>
-Package pdftex.def Info: figures/1.3.png  used on input line 120.
+Package pdftex.def Info: figures/1.3.png  used on input line 119.
 (pdftex.def)             Requested size: 325.17949pt x 222.56987pt.
 
-Overfull \vbox (1.26259pt too high) detected at line 120
+Overfull \vbox (1.26259pt too high) detected at line 119
  []
 
 
@@ -888,13 +888,13 @@ Overfull \vbox (1.26259pt too high) detected at line 120
 [7
 
  <./figures/1.3.png>]
-<figures/1.4.png, id=273, 1278.7775pt x 875.27pt>
+<figures/1.4.png, id=272, 1278.7775pt x 875.27pt>
 File: figures/1.4.png Graphic file (type png)
 <use figures/1.4.png>
-Package pdftex.def Info: figures/1.4.png  used on input line 120.
+Package pdftex.def Info: figures/1.4.png  used on input line 119.
 (pdftex.def)             Requested size: 325.17949pt x 222.56987pt.
 
-Overfull \vbox (1.26259pt too high) detected at line 120
+Overfull \vbox (1.26259pt too high) detected at line 119
  []
 
 
@@ -910,364 +910,7 @@ Overfull \vbox (1.26259pt too high) detected at line 120
 [10
 
 ]
-<figures/2.1.png, id=374, 1088.065pt x 817.0525pt>
+<figures/2.1.png, id=375, 1088.065pt x 817.0525pt>
 File: figures/2.1.png Graphic file (type png)
 <use figures/2.1.png>
-Package pdftex.def Info: figures/2.1.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[11
-
- <./figures/2.1.png>]
-
-[12
-
-]
-<figures/2.3.png, id=431, 1088.065pt x 817.0525pt>
-File: figures/2.3.png Graphic file (type png)
-<use figures/2.3.png>
-Package pdftex.def Info: figures/2.3.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[13
-
- <./figures/2.3.png>]
-<figures/2.4.png, id=460, 1088.065pt x 817.0525pt>
-File: figures/2.4.png Graphic file (type png)
-<use figures/2.4.png>
-Package pdftex.def Info: figures/2.4.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[14
-
- <./figures/2.4.png>]
-<figures/2.5.png, id=488, 1088.065pt x 817.0525pt>
-File: figures/2.5.png Graphic file (type png)
-<use figures/2.5.png>
-Package pdftex.def Info: figures/2.5.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[15
-
- <./figures/2.5.png>]
-
-[16
-
-]
-<figures/2.7.png, id=542, 1088.065pt x 817.0525pt>
-File: figures/2.7.png Graphic file (type png)
-<use figures/2.7.png>
-Package pdftex.def Info: figures/2.7.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[17
-
- <./figures/2.7.png>]
-<figures/2.8.png, id=570, 1088.065pt x 817.0525pt>
-File: figures/2.8.png Graphic file (type png)
-<use figures/2.8.png>
-Package pdftex.def Info: figures/2.8.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[18
-
- <./figures/2.8.png>]
-<figures/2.9.png, id=598, 1088.065pt x 817.0525pt>
-File: figures/2.9.png Graphic file (type png)
-<use figures/2.9.png>
-Package pdftex.def Info: figures/2.9.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[19
-
- <./figures/2.9.png>]
-<figures/2.10.png, id=627, 1088.065pt x 817.0525pt>
-File: figures/2.10.png Graphic file (type png)
-<use figures/2.10.png>
-Package pdftex.def Info: figures/2.10.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[20
-
- <./figures/2.10.png>]
-<figures/2.11.png, id=655, 1088.065pt x 817.0525pt>
-File: figures/2.11.png Graphic file (type png)
-<use figures/2.11.png>
-Package pdftex.def Info: figures/2.11.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[21
-
- <./figures/2.11.png>]
-<figures/2.12.png, id=683, 1088.065pt x 817.0525pt>
-File: figures/2.12.png Graphic file (type png)
-<use figures/2.12.png>
-Package pdftex.def Info: figures/2.12.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[22
-
- <./figures/2.12.png>]
-<figures/2.13.png, id=711, 1088.065pt x 817.0525pt>
-File: figures/2.13.png Graphic file (type png)
-<use figures/2.13.png>
-Package pdftex.def Info: figures/2.13.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[23
-
- <./figures/2.13.png>]
-<figures/2.14.png, id=739, 1088.065pt x 817.0525pt>
-File: figures/2.14.png Graphic file (type png)
-<use figures/2.14.png>
-Package pdftex.def Info: figures/2.14.png  used on input line 155.
-(pdftex.def)             Requested size: 325.17949pt x 244.1826pt.
-
-Overfull \vbox (22.87532pt too high) detected at line 155
- []
-
-
-
-[24
-
- <./figures/2.14.png>]
-<figures/3.2.png, id=767, 868.24374pt x 326.21875pt>
-File: figures/3.2.png Graphic file (type png)
-<use figures/3.2.png>
-Package pdftex.def Info: figures/3.2.png  used on input line 178.
-(pdftex.def)             Requested size: 308.06367pt x 115.74623pt.
-
-Overfull \vbox (5.97803pt too high) detected at line 178
- []
-
-
-
-[25
-
- <./figures/3.2.png>]
-<figures/potential_cycles.png, id=809, 408.3255pt x 266.1945pt>
-File: figures/potential_cycles.png Graphic file (type png)
-<use figures/potential_cycles.png>
-Package pdftex.def Info: figures/potential_cycles.png  used on input line 193.
-(pdftex.def)             Requested size: 171.14764pt x 111.57346pt.
-
-
-[26
-
- <./figures/potential_cycles.png>]
-
-[27
-
-]
-<figures/5.0.png, id=892, 1063.975pt x 448.67625pt>
-File: figures/5.0.png Graphic file (type png)
-<use figures/5.0.png>
-Package pdftex.def Info: figures/5.0.png  used on input line 216.
-(pdftex.def)             Requested size: 325.17949pt x 137.12332pt.
-
-
-[28
-
- <./figures/5.0.png>]
-<figures/5.1.png, id=920, 1299.85625pt x 591.20876pt>
-File: figures/5.1.png Graphic file (type png)
-<use figures/5.1.png>
-Package pdftex.def Info: figures/5.1.png  used on input line 216.
-(pdftex.def)             Requested size: 325.17949pt x 147.90105pt.
-
-
-[29
-
- <./figures/5.1.png>]
-<figures/5.2.png, id=948, 1124.2pt x 787.94376pt>
-File: figures/5.2.png Graphic file (type png)
-<use figures/5.2.png>
-Package pdftex.def Info: figures/5.2.png  used on input line 216.
-(pdftex.def)             Requested size: 325.17949pt x 227.9087pt.
-
-Overfull \vbox (6.60143pt too high) detected at line 216
- []
-
-
-
-[30
-
- <./figures/5.2.png>] (main.toc)
-
-[31
-
-]
-<figures/6.1.png, id=1018, 811.03pt x 494.84875pt>
-File: figures/6.1.png Graphic file (type png)
-<use figures/6.1.png>
-Package pdftex.def Info: figures/6.1.png  used on input line 230.
-(pdftex.def)             Requested size: 273.83728pt x 167.08353pt.
-
-Overfull \vbox (15.34793pt too high) detected at line 230
- []
-
-
-
-[32
-
- <./figures/6.1.png>]
-<figures/6.2.png, id=1055, 811.03pt x 494.84875pt>
-File: figures/6.2.png Graphic file (type png)
-<use figures/6.2.png>
-Package pdftex.def Info: figures/6.2.png  used on input line 230.
-(pdftex.def)             Requested size: 273.83728pt x 167.08353pt.
-
-Overfull \vbox (15.34793pt too high) detected at line 230
- []
-
-
-
-[33
-
- <./figures/6.2.png>]
-
-[34
-
-]
-<figures/7.1.png, id=1123, 1163.34625pt x 635.37375pt>
-File: figures/7.1.png Graphic file (type png)
-<use figures/7.1.png>
-Package pdftex.def Info: figures/7.1.png  used on input line 252.
-(pdftex.def)             Requested size: 325.17949pt x 177.60289pt.
-
-
-[35
-
- <./figures/7.1.png>]
-<figures/7.2.png, id=1151, 1163.34625pt x 635.37375pt>
-File: figures/7.2.png Graphic file (type png)
-<use figures/7.2.png>
-Package pdftex.def Info: figures/7.2.png  used on input line 252.
-(pdftex.def)             Requested size: 325.17949pt x 177.60289pt.
-
-
-[36
-
- <./figures/7.2.png>]
-<figures/7.3.png, id=1181, 1163.34625pt x 635.37375pt>
-File: figures/7.3.png Graphic file (type png)
-<use figures/7.3.png>
-Package pdftex.def Info: figures/7.3.png  used on input line 252.
-(pdftex.def)             Requested size: 325.17949pt x 177.60289pt.
-
-
-[37
-
- <./figures/7.3.png>]
-<figures/7.4.png, id=1210, 1163.34625pt x 635.37375pt>
-File: figures/7.4.png Graphic file (type png)
-<use figures/7.4.png>
-Package pdftex.def Info: figures/7.4.png  used on input line 252.
-(pdftex.def)             Requested size: 325.17949pt x 177.60289pt.
-
-
-[38
-
- <./figures/7.4.png>]
-
-[39
-
-]
-
-[40
-
-] (main.bbl)
-
-[41
-
- <C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamericonarticle.pdf>]
-\tf@nav=\write6
-\openout6 = `main.nav'.
-
-\tf@toc=\write7
-\openout7 = `main.toc'.
-
-\tf@snm=\write8
-\openout8 = `main.snm'.
-
- (main.aux)
- ***********
-LaTeX2e <2025-06-01> patch level 1
-L3 programming layer <2025-10-09>
- ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 9E19E4E5BAA8B312B5A706C9ED081C7B;534.
- ) 
-Here is how much of TeX's memory you used:
- 27214 strings out of 468080
- 547989 string characters out of 5424319
- 903173 words of memory out of 5000000
- 55241 multiletter control sequences out of 15000+600000
- 642553 words of font info for 96 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 128i,15n,123p,435b,696s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{Navigation42} has been referenced but does not exist, replaced by a fixed one
-
-<C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss17.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss9.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi10.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Omistaja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb>
-Output written on main.pdf (41 pages, 1115841 bytes).
-PDF statistics:
- 1400 PDF objects out of 1440 (max. 8388607)
- 90 named destinations out of 1000 (max. 500000)
- 546 words of extra memory for PDF output out of 10000 (max. 10000000)
-
+Package pdftex.def Info: figu
